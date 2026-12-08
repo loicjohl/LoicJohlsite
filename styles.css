@@ -199,7 +199,7 @@ button { cursor: pointer; font-family: inherit; border: none; background: none; 
   padding: 18px 40px;
   background: linear-gradient(to bottom, rgba(0,3,21,0.92), transparent);
   backdrop-filter: blur(6px);
-  transform: translateY(-100%);
+  transform: translateY(0);
   transition: background 0.6s, transform 0.5s cubic-bezier(0.23, 1, 0.32, 1);
 }
 
